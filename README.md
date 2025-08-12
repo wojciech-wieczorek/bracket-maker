@@ -1,1 +1,5 @@
-hello, world!
+# Installation
+## Run in development mode
+```
+ npm run dev
+```
